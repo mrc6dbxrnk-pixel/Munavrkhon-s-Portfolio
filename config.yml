@@ -1,0 +1,46 @@
+
+backend:
+  name: test-repo
+
+media_folder: "static/uploads"
+public_folder: "/static/uploads"
+
+collections:
+  - name: "news"
+    label: "Новости"
+    folder: "content/news/ru"
+    create: true
+    fields:
+      - {label: "Заголовок", name: "title", widget: "string"}
+      - {label: "Дата", name: "date", widget: "datetime"}
+      - {label: "Фото", name: "image", widget: "image"}
+      - {label: "Видео", name: "video", widget: "file", required: false}
+      - {label: "Теги", name: "tags", widget: "list", required: false}
+      - {label: "Текст", name: "body", widget: "markdown"}
+
+  - name: "materials"
+    label: "Материалы"
+    folder: "content/materials"
+    create: true
+    fields:
+      - {label: "Название", name: "title", widget: "string"}
+      - {label: "Файл", name: "file", widget: "file"}
+      - {label: "Описание", name: "desc", widget: "text"}
+
+  - name: "projects"
+    label: "Проекты"
+    folder: "content/projects"
+    create: true
+    fields:
+      - {label: "Название", name: "title", widget: "string"}
+      - {label: "Описание", name: "body", widget: "markdown"}
+      - {label: "Фото", name: "image", widget: "image"}
+
+  - name: "achievements"
+    label: "Достижения"
+    folder: "content/achievements"
+    create: true
+    fields:
+      - {label: "Название", name: "title", widget: "string"}
+      - {label: "Описание", name: "body", widget: "markdown"}
+      - {label: "Фото", name: "image", widget: "image"}
